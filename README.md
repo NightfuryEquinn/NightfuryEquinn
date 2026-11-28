@@ -116,7 +116,7 @@
 | [ME-Website](https://github.com/NightfuryEquinn/ME-Website) ([live](https://nightfuryequinn.github.io/ME-Website/)) | 🌐 HTML5 | ✅ |
 | [ME-Website II](https://github.com/NightfuryEquinn/ME-Website-II) ([live](https://me-website-ii.vercel.app/)) | ▲ Next.js | ✅ |
 | [ME-Website III](https://github.com/NightfuryEquinn/ME-Website-III) ([live]()) | ▲ Next.js | ⌛️ |
-| [Custos](https://github.com/NightfuryEquinn/Custos) ([live](https://custos.vercel.app/)) | ⚛️ React | ✅ |
+| [Custos](https://github.com/NightfuryEquinn/Custos) ([live](https://custos.nightfuryequinn.app)) | ⚛️ React | ✅ |
 | [Journal](https://github.com/NightfuryEquinn/Journal) | ⚛️ React | ✅ |
 | [Sector NULL](https://github.com/NightfuryEquinn/Sector-Null) ([live](https://sector-null.vercel.app/)) | ⚛️ React | ✅ |
 | [Tarot](https://github.com/NightfuryEquinn/Tarot) ([live](https://midnight-arcana.nightfuryequinn.app/)) | ▲ Next.js | ✅ |
